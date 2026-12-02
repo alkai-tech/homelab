@@ -1,0 +1,18 @@
+# keys and certificates
+*.key
+*.pem
+*.pfx
+id_*
+
+# backups, reports, logs
+*.tar.gz
+reports/
+*.log
+
+# secrets
+*.env
+secrets*
+
+# system
+.DS_Store
+Thumbs.db
