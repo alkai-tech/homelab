@@ -13,7 +13,7 @@ Zpevněný webový server `srv-linux01` (10.10.10.20) v laboratorní síti.
 | `configs/backup-homelab.service`, `.timer` | `/etc/systemd/system/` |
 | `scripts/backup-homelab.sh` | `/usr/local/bin/backup-homelab.sh` |
 
-## Postup (stručně)
+## Postup
 
 1. Nainstalovat Ubuntu Server, nastavit hostname `srv-linux01`, nainstalovat OpenSSH server.
 2. Statická IP na host-only adaptéru (netplan), `sudo netplan try`.
