@@ -1,0 +1,10 @@
+# Install to: /etc/systemd/system/backup-homelab.timer
+[Unit]
+Description=Denni zaloha v 02:30
+
+[Timer]
+OnCalendar=*-*-* 02:30:00
+Persistent=true
+
+[Install]
+WantedBy=timers.target

@@ -1,0 +1,11 @@
+# Install to: /etc/netplan/50-cloud-init.yaml (then: sudo chmod 600 ..., sudo netplan try)
+# Interface names may differ on your system, check with: ip -br link
+network:
+  version: 2
+  ethernets:
+    enp0s3:            # NAT adapter (internet, updates)
+      dhcp4: true
+    enp0s8:            # Host-only adapter (lab network)
+      dhcp4: false
+      addresses:
+        - 10.10.10.20/24

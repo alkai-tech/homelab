@@ -1,0 +1,7 @@
+# Install to: /etc/systemd/system/backup-homelab.service
+[Unit]
+Description=Zaloha konfigurace a webu
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/backup-homelab.sh
