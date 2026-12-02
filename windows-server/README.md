@@ -41,10 +41,6 @@ Get-SmbShareAccess -Name Sales
 
 ## Řešení problémů
 
-(Sem vlož sekci „Řešení problémů“ pro Windows ze souboru `readme-troubleshooting-cz.md`.)
-
-## Řešení problémů
-
 VirtualBox: Could not open the medium ... DC01.vdi (VERR_FILE_NOT_FOUND)
 Příznak: VM se nespustila, VirtualBox nenašel virtuální disk.
 Příčina: v registru VirtualBoxu zůstal záznam o disku, který na disku už neexistoval.
