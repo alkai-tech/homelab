@@ -14,7 +14,7 @@ Doménový řadič `DC01` (10.10.10.10), doména `lab.local`. Klient s Windows 1
 
 Skripty jsou záměrně jen v ASCII (Windows PowerShell 5.1 čte soubory bez BOM jako ANSI).
 
-## Postup (stručně, PowerShell jako správce)
+## Postup 
 
 1. Nainstalovat Windows Server 2022, přejmenovat na `DC01`, aktualizovat, nastavit statickou IP `10.10.10.10/24` na host-only adaptéru.
 2. Role a povýšení na doménový řadič:
